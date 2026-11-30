@@ -1,4 +1,7 @@
 ---
+- name: Installing andrewrothstein.alpineglibcshim
+  ansible.builtin.include_role:
+    name: andrewrothstein.alpineglibcshim
 - name: Resolve platform specific vars
   ansible.builtin.include_vars: '{{ item }}'
   with_first_found:
