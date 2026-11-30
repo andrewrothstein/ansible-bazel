@@ -32,5 +32,3 @@ galaxy_info:
         - jammy
         - noble
   role_name: bazel
-dependencies:
-  - role: andrewrothstein.alpineglibcshim
