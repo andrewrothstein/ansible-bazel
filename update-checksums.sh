@@ -55,6 +55,6 @@ dl_ver() {
     cat "$TMP/bazel_nojdk.yml" >> "$OUT_DIR/bazel_nojdk_checksums.yml"
 }
 
-for v in "${@:-9.3.3}"; do
+for v in "${@:-9.4.0}"; do
     dl_ver "$v"
 done

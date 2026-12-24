@@ -298,3 +298,12 @@ bazel_nojdk_checksums:
     darwin-arm64: sha256:a404774c826a5322de4fa621dd03d9d83abf61544238f0cc9149291a03a7464f
     # https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel_nojdk-9.3.3-darwin-x86_64.sha256
     darwin-x86_64: sha256:ae392bcc92ff73da614d58bd36e0da0ac32fbeb830c4423184829c3f11de9cc6
+  '9.4.0':
+    # https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-linux-arm64.sha256
+    linux-arm64: sha256:0a9fa9f5f8e94a618507a4bd5a6f38838065b110a5249d42eb37b9a355edf52c
+    # https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-linux-x86_64.sha256
+    linux-x86_64: sha256:cff6d2f15906decf53cbc5f6754d751c27245f4b53cdea54a1775b01f3180d0c
+    # https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-darwin-arm64.sha256
+    darwin-arm64: sha256:9e2ec8322bcdc1930b216ec55f1707d27d32fad8706d75fea9445f367ff35564
+    # https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel_nojdk-9.4.0-darwin-x86_64.sha256
+    darwin-x86_64: sha256:2aa7a6f7ffdd2adcc7f271523b295115c536a2cdf98d5d832daa28b1a118d5f0
