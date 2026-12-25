@@ -514,3 +514,14 @@ bazel_checksums:
     darwin-x86_64: sha256:091ff8dd8ccda4cb0bd79af66b353d47d4f5d36de507fe0ac94c99ea918c17b3
     # https://github.com/bazelbuild/bazel/releases/download/9.3.3/bazel-9.3.3-windows-x86_64.exe.sha256
     windows-x86_64: sha256:9047d4453819a4215b7f95f97f38d084fc199a62dc961bce2244a4b0c975304b
+  '9.4.0':
+    # https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-linux-arm64.sha256
+    linux-arm64: sha256:5d9b8944bccfe51e6de6926299f3f66a7032d02fd8c946a91caf9f3969ed18f1
+    # https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-linux-x86_64.sha256
+    linux-x86_64: sha256:f7d70d1e2a3d34957b5dfe9c6af5951d86067c3ae0da424bbd8418c01fad7685
+    # https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-darwin-arm64.sha256
+    darwin-arm64: sha256:e5c965578ee480a1f1ada75f8679db1e32a1b1a6740a5c11100b8f9cbc803266
+    # https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-darwin-x86_64.sha256
+    darwin-x86_64: sha256:bb205ba00664e7630ff61d422b4a2370ac3ef7b27263cdd7f1293584a63f5bac
+    # https://github.com/bazelbuild/bazel/releases/download/9.4.0/bazel-9.4.0-windows-x86_64.exe.sha256
+    windows-x86_64: sha256:eedf161b141e1ba74122030fc3e2887f704b27020b0a57af9374d85bc0f0240e
