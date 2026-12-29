@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v5.0.1
 - name: andrewrothstein.alpineglibcshim
-  version: v5.0.0
+  src: https://github.com/andrewrothstein/ansible-alpineglibcshim.git
+  scm: git
+  version: 0aba3b32455bc64553aef871bf20f6e7363f9af2
