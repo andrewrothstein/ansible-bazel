@@ -16,12 +16,12 @@
   },
   {
     "OS": "fedora",
-    "OS_VER": "43",
+    "OS_VER": "44",
     "platforms": "linux/amd64,linux/arm64"
   },
   {
     "OS": "fedora",
-    "OS_VER": "44",
+    "OS_VER": "45",
     "platforms": "linux/amd64,linux/arm64"
   },
   {
@@ -57,6 +57,11 @@
   {
     "OS": "ubuntu",
     "OS_VER": "noble",
+    "platforms": "linux/amd64,linux/arm64"
+  },
+  {
+    "OS": "ubuntu",
+    "OS_VER": "resolute",
     "platforms": "linux/amd64,linux/arm64"
   }
 ]
